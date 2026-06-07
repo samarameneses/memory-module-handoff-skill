@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory Module Handoff"
+  short_description: "Register project work in Memory Module"
+  default_prompt: "Use $memory-module-handoff to register this project work in Memory Module and create self-sufficient tasks with full handoff context."
